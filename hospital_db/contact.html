@@ -1,0 +1,125 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <link rel="stylesheet" href="contact.css" />
+    <style>
+        #menuSearch {
+            padding: 8px;
+            margin: 10px 0;
+            width: 200px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+    </style>
+    <script>
+        function searchMenu() {
+            let input = document.getElementById('menuSearch').value.toLowerCase();
+            let links = document.querySelectorAll('.nav-links li');
+            
+            links.forEach(link => {
+                let text = link.textContent.toLowerCase();
+                if (text.includes(input)) {
+                    link.style.display = "block";
+                } else {
+                    link.style.display = "none";
+                }
+            });
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Care Compass Hospitals</h1>
+            <input type="text" id="menuSearch" onkeyup="searchMenu()" placeholder="Search menu...">
+            <nav>
+                <ul class="nav-links">
+
+                    <li><a href="HTMLPage1.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="doctor.html">Doctors</a></li>
+                    <li><a href="view_feedback.php">Feedback</a></li>
+                    <li><a href="HTMLPage4.html">Appointments</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+
+    <section id="contact">
+        <div class="container">
+
+            <h2>Contact Care Compass Hospitals</h2>
+            <div class="contact-boxes">
+                <div class="box1">
+                    <h3>Colombo</h3>
+                    <ul>
+                        <li>Care Compass Hospitals, Colombo2</li>
+                        <li>011-24861732</li>
+                        <li>carecompasshospitalcolombo@gmail.com</li>
+                    </ul>
+                </div>
+                <div class="box2">
+                    <h4> Kandy</h4>
+                    <ul>
+                        <li>Care Compass Hospital, Kandy</li>
+                        <li>081-3282417</li>
+                        <li>carecompasshospitalkandy@gmail.com</li>
+                    </ul>
+                </div>
+                <div class="box3">
+                    <h4> Kurunegala</h4>
+                    <ul>
+                        <li>Care Compass Hospital, Kurunegala</li>
+                        <li>037-5731945</li>
+                        <li>carecompasshospitalkurunegala@gmail.com</li>
+                    </ul>
+                </div>
+            </div>
+            <p>Please complete the form below, so we can provide quick and efficient service.</p>
+        </div>
+        <div class="row">
+            <div class="column">
+            </div>
+                
+            <div class="column">
+                <form action="contact.php" method="POST">
+                    <label for="fname">Full Name</label>
+                    <input type="text" id="fname" name="fullname" placeholder="Your name.." required>
+            
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter Your email id.." required />
+            
+                    <label for="pnumber">Phone Number</label>
+                    <input type="text" id="pnumber" name="phonenumber" placeholder="Enter 10 digits" required />
+            
+                    <label for="country">Country</label>
+                    <input type="text" id="cname" name="country" placeholder="Your country.." required />
+            
+                    <label for="subject">Subject</label>
+                    <textarea id="subject" name="subject" placeholder="Write something.." style="height:170px" required></textarea>
+            
+                    <button type="submit">Submit</button>
+                </form>
+            </div>
+            
+
+    <footer>
+        <p>&copy; 2024 Care Compass Hospitals. All Rights Reserved.</p>
+        <nav>
+            <ul class="footer-nav">
+                <li><a href="#privacy-policy">Privacy Policy</a></li>
+                <li><a href="#terms-of-service">Terms of Service</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+</body>
+</html>

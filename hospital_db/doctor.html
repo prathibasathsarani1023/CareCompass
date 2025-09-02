@@ -1,0 +1,209 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <link rel="stylesheet" href="doctor.css" />
+    <style>
+        #menuSearch {
+            padding: 8px;
+            margin: 10px 0;
+            width: 200px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+    </style>
+    <script>
+        function searchMenu() {
+            let input = document.getElementById('menuSearch').value.toLowerCase();
+            let links = document.querySelectorAll('.nav-links li');
+            
+            links.forEach(link => {
+                let text = link.textContent.toLowerCase();
+                if (text.includes(input)) {
+                    link.style.display = "block";
+                } else {
+                    link.style.display = "none";
+                }
+            });
+        }
+    </script>
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h1>Care Compass Hospitals</h1>
+            <input type="text" id="menuSearch" onkeyup="searchMenu()" placeholder="Search menu...">
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="HTMLPage1.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="doctor.html">Doctors</a></li>
+                    <li><a href="view_feedback.php">Feedback</a></li>
+                    <li><a href="HTMLPage4.html">Appointments</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="container">
+        <h2>Doctors at Care Compass Hospitals</h2>
+
+        <div class="branch" id="colombo">
+            <h3>Colombo Branch</h3>
+            <div class="doctor-card">
+                <img src="doctor1.jpg" alt="Dr.Shalani Fernando">
+                <h3>Dr.Shalani Fernando</h3>
+                <p>Cardiologist</p>
+                <p>Email: shalanifernando@gmail.com</p>
+                <p>Phone: +94 71 234 5678</p>
+            </div>
+            <div class="doctor-card">
+                <img src="doctor.jpg" alt="Dr.Ruwan Silva">
+                <h3>Dr.Ruwan Silva</h3>
+                <p>Obstetrics and Gynecologist</p>
+                <p>Email: ruwansilva@gmail.com</p>
+                <p>Phone: +94 77 234 5679</p>
+            </div>
+            <div class="doctor-card">
+                <img src="doctor3.jpg" alt="Dr.Anura Wijesekara">
+                <h3>Dr.Anura Wijesekara</h3>
+                <p>Dermatologist</p>
+                <p>Email: anurawijesekara@gmail.com</p>
+                <p>Phone: +94 71 234 5680</p>
+            </div>
+            <div class="doctor-card">
+                <img src="doctor7.jpg" alt="Dr.Nirosh Jayasinghe">
+                <h3>Dr.Nirosh Jayasinghe</h3>
+                <p>Pediatrician</p>
+                <p>Email: niroshajayasinghe@gmail.com</p>
+                <p>Phone: +94 72 234 5681</p>
+            </div>
+            <div class="doctor-card">
+                <img src="doctor9.jpg" alt="Dr.Nuwan Dissanayake">
+                <h3>Dr.Nuwan Dissanayake</h3>
+                <p>Neurologist</p>
+                <p>Email: nuwandissanayake@gmail.com</p>
+                <p>Phone: +94 75 234 5682</p>
+            </div>
+            <div class="doctor-card">
+                <img src="doctor8.jpg" alt="Dr.Vihaga Thennakoon">
+                <h3>Dr.Vihaga Thennakoon</h3>
+                <p>Orthopedic Surgeon</p>
+                <p>Email: vihagathennakoon@gmail.com</p>
+                <p>Phone: +94 71 234 5683</p>
+            </div>
+        </div>
+
+        <div class="branch" id="kandy">
+            <h3>Kandy Branch</h3>
+            <div class="doctor-card">
+                <img src="doctor10.jpg" alt="Dr.Nimal Jayawardena">
+                <h3>Dr.Nimal Jayawardena</h3>
+                <p>Cardiologist</p>
+                <p>Email: nimaljayawardena@gmail.com</p>
+                <p>Phone: +94 77 876 5432</p>
+            </div>
+            <div class="doctor-card">
+                <img src="doctor11.jpg" alt="Dr.Kasun Rodrigo">
+                <h3>Dr.Kasun Rodrigo</h3>
+                <p>Obstetrics and Gynecologist</p>
+                <p>Email: kasunrodrigo@gmail.com</p>
+                <p>Phone: +94 72 876 5433</p>
+            </div>
+            <div class="doctor-card">
+                <img src="doctor12.jpg" alt="Dr.Kamal Gunasekara">
+                <h3>Dr.Kamal Gunasekara</h3>
+                <p>Dermatologist</p>
+                <p>Email: kamalgunasekara@gmail.com</p>
+                <p>Phone: +94 77 876 5434</p>
+            </div>
+            <div class="doctor-card">
+                <img src="doctor2.jpg" alt="Dr.Kalpani Rathnayake">
+                <h3>Dr.Kalpani Rathnayake</h3>
+                <p>Pediatrician</p>
+                <p>Email: kalpanirathnayake.com</p>
+                <p>Phone: +94 75 876 5435</p>
+            </div>
+            <div class="doctor-card">
+                <img src="doctor4.jpg" alt="Dr.Malini Wijesinghe">
+                <h3>Dr.Malini Wijesinghe</h3>
+                <p>Neurologist</p>
+                <p>Email: maliniwijesinghe@gmail.com</p>
+                <p>Phone: +94 70 876 5436</p>
+            </div>
+            <div class="doctor-card">
+                <img src="doctor13.jpg" alt="Dr.Samantha Herath">
+                <h3>Dr.Samantha Herath</h3>
+                <p>Orthopedic Surgeon</p>
+                <p>Email: samanthaherath@gmail.com</p>
+                <p>Phone: +94 77 876 5437</p>
+            </div>
+        </div>
+
+        <div class="branch" id="kurunegala">
+            <h3>Kurunegala Branch</h3>
+            <div class="doctor-card">
+                <img src="doctor5.jpg" alt="Dr.Piyumi Senarath">
+                <h3>Dr.Piyumi Senarath</h3>
+                <p>Cardiologist</p>
+                <p>Email: piyumisenarath@gmail.com</p>
+                <p>Phone: +94 77 578 4567</p>
+            </div>
+            <div class="doctor-card">
+                <img src="doctor14.jpg" alt="Dr.Chathura Senanayake">
+                <h3>Dr.Chathura Senanayake</h3>
+                <p>Orthopedic Surgeon</p>
+                <p>Email: chathurasenanayake.com</p>
+                <p>Phone: +94 70 432 5437</p>
+            </div>
+            <div class="doctor-card">
+                <img src="doctor15.jpg" alt="Dr.Manoj Peris">
+                <h3>Dr.Manoj Peris</h3>
+                <p>Obstetrics and Gynecologist</p>
+                <p>Email: manojperis@gmail.com</p>
+                <p>Phone: +94 71 4567 5433</p>
+            </div>
+            <div class="doctor-card">
+                <img src="doctor16.jpg" alt="Dr.Rashun">
+                <h3>Dr.Rashun</h3>
+                <p>Dermatologist</p>
+                <p>Email: rashun@gmail.com</p>
+                <p>Phone: +94 75 876 5434</p>
+            </div>
+            <div class="doctor-card">
+                <img src="doctor18.jpg" alt="Dr.Sapun Sathsara">
+                <h3>Dr.Sapun Sathsara</h3>
+                <p>Pediatrician</p>
+                <p>Email: sapunsathsara@gmail.com</p>
+                <p>Phone: +94 76 176 5995</p>
+            </div>
+            <div class="doctor-card">
+                <img src="doctor6.jpg" alt="Dr.Sadali Wanigasekare">
+                <h3>Dr.Sadali Wanigasekare</h3>
+                <p>Neurologist</p>
+                <p>Email: sadaliwanigasekare@gmail.com</p>
+                <p>Phone: +94 70 678 3336</p>
+            </div>
+        </div>
+    </div>
+
+
+ <footer>
+        <p>&copy; 2024 Care Compass Hospitals. All Rights Reserved.</p>
+        <nav>
+            <ul class="footer-nav">
+                <li><a href="#privacy-policy">Privacy Policy</a></li>
+                <li><a href="#terms-of-service">Terms of Service</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+</body>
+</html>

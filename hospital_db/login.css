@@ -1,0 +1,117 @@
+﻿body {
+    background-image: url(image.jpg);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+    background-size: 100% 100%;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+header {
+    background: cornflowerblue;
+    padding: 1rem 0;
+    text-align: center;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+    padding: 0;
+    margin: 0;
+}
+
+    .nav-links a {
+        color: white;
+        text-decoration: none;
+    }
+
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+
+header h1 {
+    font-size: 2.5rem;
+    color: black;
+}
+
+footer {
+    width: 100%;
+    height: 100px;
+    margin-top: 15%;
+    background: cornflowerblue;
+    color: white;
+    text-align: center;
+}
+
+.footer-nav {
+    list-style: none;
+    display: flex;
+    gap: 1rem;
+    justify-content: center;
+}
+
+    .footer-nav a:hover {
+        text-decoration: underline;
+    }
+
+#login .login-forms {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px; /* Increased the gap between the login forms */
+}
+
+.login-form {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    width: 48%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+    .login-form h3 {
+        font-size: 1.5em;
+        margin-bottom: 15px;
+        color: black;
+    }
+
+    .login-form label {
+        display: block;
+        font-size: 1em;
+        margin-bottom: 5px;
+        color: black;
+    }
+
+    .login-form input {
+        width: 100%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+        font-size: 1em;
+    }
+
+    .login-form button {
+        background-color: lightblue;
+        color: black;
+        border: none;
+        padding: 10px 20px;
+        font-size: 1em;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: background-color 0.3s ease;
+    }
+
+        .login-form button:hover {
+            background-color: skyblue;
+        }

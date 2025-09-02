@@ -1,0 +1,119 @@
+﻿<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+    <link rel="stylesheet" href="appointment.css" />
+    <style>
+        #menuSearch {
+            padding: 8px;
+            margin: 10px 0;
+            width: 200px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+    </style>
+    <script>
+        function searchMenu() {
+            let input = document.getElementById('menuSearch').value.toLowerCase();
+            let links = document.querySelectorAll('.nav-links li');
+            
+            links.forEach(link => {
+                let text = link.textContent.toLowerCase();
+                if (text.includes(input)) {
+                    link.style.display = "block";
+                } else {
+                    link.style.display = "none";
+                }
+            });
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Care Compass Hospitals</h1>
+            <input type="text" id="menuSearch" onkeyup="searchMenu()" placeholder="Search menu...">
+            <nav>
+                <ul class="nav-links">
+
+                    <li><a href="HTMLPage1.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="doctor.html">Doctors</a></li>
+                    <li><a href="view_feedback.php">Feedback</a></li>
+                    <li><a href="HTMLPage4.html">Appointments</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="appointment">
+        <div class="container">
+            <h2>Schedule an Appointment</h2>
+            <form action="submit_appointment.php" method="POST">
+                <label for="name">Full Name:</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="date">Appointment Date:</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="time">Appointment Time:</label>
+                <input type="time" id="time" name="time" required>
+
+                <label for="branch">Select Branch:</label>
+                <select id="branch" name="branch" required>
+                    <option value="">--Choose a Branch--</option>
+                    <option value="Colombo">Colombo</option>
+                    <option value="Kandy">Kandy</option>
+                    <option value="Kurunegala">Kurunegala</option>
+                </select>
+
+                <label for="doctor">Select Doctor:</label>
+                <select id="doctor" name="doctor" required>
+                    <option value="">--Choose a Doctor--</option>
+                    <option value="Dr.Shalani Fernando">Dr.Shalani Fernando (Cardiology)</option>
+                    <option value="Dr.Ruwan Silva">Dr.Ruwan Silva(Obstetrics and Gynecologist)</option>
+                    <option value="Dr.Dr.Anura Wijesekara">Dr.Dr.Anura Wijesekara (Dermatologist)</option>
+                    <option value="Dr.Dr.Nirosh Jayasinghe">Dr.Nirosh Jayasinghe (Pediatrician)</option>
+                    <option value="Dr.Nuwan Dissanayake">Dr.Dr.Nuwan Dissanayake(Neurologis)</option>
+                    <option value="Dr.Vihaga Thennakoon">Dr.Vihaga Thennakoon(Orthopedic Surgeon)</option>
+                    <option value="Dr.Nimal Jayawardena">Dr.Nimal Jayawardena(Cardiologist)</option>
+                    <option value="Dr.Kasun Rodrigo">Dr.Kasun Rodrigo(Obstetrics and Gynecologist)</option>
+                    <option value="Dr.Kamal Gunasekara">Dr.Kamal Gunasekara(Dermatologist)</option>
+                    <option value="Dr.Kalpani Rathnayake">Dr.Kalpani Rathnayake(Pediatrician)</option>
+                    <option value="Dr.Malini Wijesinghe">Dr.Malini Wijesinghe(Neurologist)</option>
+                    <option value="Dr.Samantha Herath ">Dr. Samantha Herath(Orthopedic Surgeon)</option>
+                    <option value="Dr.Piyumi Senarath ">Dr.Piyumi Senarath (Cardiologist)</option>
+                    <option value="Dr.Chathura Senanayake ">Dr.Chathura Senanayake (Orthopedic Surgeon)</option>
+                    <option value="Dr.Manoj Peris ">Dr.Manoj Peris (Obstetrics and Gynecologist)</option>
+                    <option value="Dr.Rashun ">Dr.Rashun (Dermatologist)</option>
+                    <option value="Dr.Sapun Sathsara ">Dr.Sapun Sathsara (Pediatrician)</option>
+                    <option value="Dr.Sadali Wanigasekare ">Dr.Sadali Wanigasekare (Neurologist)</option>
+
+                </select>
+
+                <button type="submit">Book Appointment</button>
+            </form>
+        </div>
+    </section>
+    <footer>
+        <p>&copy; 2024 Care Compass Hospitals. All Rights Reserved.</p>
+        <nav>
+            <ul class="footer-nav">
+                <li><a href="#privacy-policy">Privacy Policy</a></li>
+                <li><a href="#terms-of-service">Terms of Service</a></li>
+            </ul>
+        </nav>
+    </footer>
+
+</body>
+</html>
+

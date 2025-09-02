@@ -1,0 +1,93 @@
+﻿<!DOCTYPE html>
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title>Login</title>
+    <link rel="stylesheet" href="login.css" />
+    <style>
+        #menuSearch {
+            padding: 8px;
+            margin: 10px 0;
+            width: 200px;
+            border: 1px solid #ccc;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+    </style>
+    <script>
+        function searchMenu() {
+            let input = document.getElementById('menuSearch').value.toLowerCase();
+            let links = document.querySelectorAll('.nav-links li');
+            
+            links.forEach(link => {
+                let text = link.textContent.toLowerCase();
+                if (text.includes(input)) {
+                    link.style.display = "block";
+                } else {
+                    link.style.display = "none";
+                }
+            });
+        }
+    </script>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Care Compass Hospitals</h1>
+            <input type="text" id="menuSearch" onkeyup="searchMenu()" placeholder="Search menu...">
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="HTMLPage1.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="doctor.html">Doctors</a></li>
+                    <li><a href="view_feedback.php">Feedback</a></li>
+                    <li><a href="HTMLPage4.html">Appointments</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="login.html">Login</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="login">
+        <div class="container">
+            <h2>Login</h2>
+            <div class="login-forms">
+                <form action="admin_login.php" method="POST" class="login-form">
+                    <h3>Admin Login</h3>
+                    <label for="admin-email">Email:</label>
+                    <input type="email" id="admin-email" name="admin_email" required>
+                
+                    <label for="admin-password">Password:</label>
+                    <input type="password" id="admin-password" name="admin_password" required>
+                
+                    <button type="submit">Login</button>
+                </form>
+
+                <form action="user_login.php" method="POST" class="login-form">
+                    <h3>User Login</h3>
+                    <label for="user-email">Email:</label>
+                    <input type="email" id="user-email" name="user_email" required>
+
+                    <label for="user-password">Password:</label>
+                    <input type="password" id="user-password" name="user_password" required>
+
+                    <button type="submit">Login</button>
+                </form>
+            </div>
+            <p>New user? <a href="sign up.html">Sign Up Here</a></p>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2024 Care Compass Hospitals. All Rights Reserved.</p>
+        <nav>
+            <ul class="footer-nav">
+                <li><a href="#privacy-policy">Privacy Policy</a></li>
+                <li><a href="#terms-of-service">Terms of Service</a></li>
+            </ul>
+        </nav>
+    </footer>
+</body>
+</html>
